@@ -28,6 +28,11 @@ To create orthographic view of given 3D model
 
 ## OUTPUT
 
+
+
+
+
+
 <img width="1016" height="712" alt="Screenshot 2026-12-06 181850" src="https://github.com/user-attachments/assets/9122966f-37d7-430c-8342-60de7f94a83f" />
 
 
